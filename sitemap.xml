@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://nepalifx.com/</loc>
-    <lastmod>2026-05-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://nepalifx.com/</loc></url>
+  <url><loc>https://nepalifx.com/products/sulav-yatra/</loc></url>
+  <url><loc>https://nepalifx.com/products/lenden-notes/</loc></url>
+  <url><loc>https://nepalifx.com/products/uk-test-path/</loc></url>
+  <url><loc>https://nepalifx.com/lenden-notes/privacy-policy.html</loc></url>
 </urlset>

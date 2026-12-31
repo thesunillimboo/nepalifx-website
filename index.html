@@ -55,6 +55,42 @@
 
     <link rel="icon" href="assets/nepalifx-favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="css/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "name": "NepaliFx",
+            "url": "https://nepalifx.com/",
+            "logo": "https://nepalifx.com/assets/nepalifx-logo-dark.svg"
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Sulav Yatra",
+                "item": "https://nepalifx.com/products/sulav-yatra/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "LenDen Notes",
+                "item": "https://nepalifx.com/products/lenden-notes/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "UK Test Path",
+                "item": "https://nepalifx.com/products/uk-test-path/"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <header class="site-header">
@@ -69,7 +105,7 @@
       <button
         class="menu-toggle"
         type="button"
-        aria-label="Open navigation menu"
+        aria-label="Navigation menu" aria-controls="site-nav"
         aria-expanded="false"
       >
         <span class="menu-icon" aria-hidden="true">☰</span>
@@ -78,7 +114,7 @@
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <a href="#story">Story</a>
         <a href="#build">What We Build</a>
-        <a href="#now">Building Now</a>
+        <a href="#now">Our Products</a>
         <a href="#with-us">Build With Us</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -112,7 +148,7 @@
           <img
             src="assets/hero-cover.webp"
             alt="NepaliFx creative studio cover visual inspired by Nepal"
-            class="hero-cover-image"
+            class="hero-cover-image" width="1774" height="887" fetchpriority="high"
           />
         </div>
       </section>
@@ -215,7 +251,7 @@
 
       <section id="now" class="section now-section">
         <div class="now-header reveal">
-          <p class="section-label">Building now</p>
+          <p class="section-label">Our products</p>
           <h2>Products with purpose.</h2>
           <p>
             NepaliFx is evolving from a traditional creative agency into a
@@ -224,23 +260,24 @@
         </div>
 
         <div class="project-grid">
-          <article class="project-card reveal">
-            <p class="project-type">Travel platform</p>
+          <a class="project-card" href="/products/sulav-yatra/" aria-label="Explore Sulav Yatra">
+            <p class="project-type">Travel</p>
             <h3>Sulav Yatra</h3>
-            <p>
-              A Nepal travel information platform focused on making travel
-              guidance more reliable, affordable and accessible.
-            </p>
-          </article>
-
-          <article class="project-card reveal">
-            <p class="project-type">Mobile app</p>
+            <p class="project-summary">Plan a trip through Nepal with destination guides, cultural stories and practical travel tips.</p>
+            <span>Explore product →</span>
+          </a>
+          <a class="project-card" href="/products/lenden-notes/" aria-label="Explore LenDen Notes">
+            <p class="project-type">Personal finance</p>
             <h3>LenDen Notes</h3>
-            <p>
-              A modern lending and borrowing tracker designed for everyday
-              people who need clarity in money records.
-            </p>
-          </article>
+            <p class="project-summary">Keep track of money you lend or borrow, from the first payment to the final repayment.</p>
+            <span>Explore product →</span>
+          </a>
+          <a class="project-card" href="/products/uk-test-path/" aria-label="Explore UK Test Path">
+            <p class="project-type">Education</p>
+            <h3>UK Test Path</h3>
+            <p class="project-summary">Prepare for the Life in the UK test with free study guides and practice questions.</p>
+            <span>Explore product →</span>
+          </a>
         </div>
       </section>
 

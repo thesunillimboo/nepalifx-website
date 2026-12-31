@@ -1,3 +1,6 @@
+const allowMotion = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (allowMotion) document.documentElement.classList.add("motion");
+
 const revealElements = document.querySelectorAll(".reveal");
 const navLinks = document.querySelectorAll(".site-nav a");
 const sections = document.querySelectorAll("main section[id]");
@@ -37,7 +40,7 @@ const updateActiveNav = () => {
 };
 
 const heroParallax = () => {
-  if (!heroImage || window.innerWidth < 1000) return;
+  if (!allowMotion || !heroImage || window.innerWidth < 1000) return;
 
   const scrollY = window.scrollY;
   heroImage.style.transform = `scale(1.04) translateY(${scrollY * 0.025}px)`;
@@ -57,7 +60,7 @@ if (menuToggle && siteNav) {
   });
 }
 
-window.addEventListener("scroll", () => {
+if (sections.length || revealElements.length) window.addEventListener("scroll", () => {
   revealOnScroll();
   updateActiveNav();
   heroParallax();
